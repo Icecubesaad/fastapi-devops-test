@@ -119,3 +119,4 @@ async def get_stats():
 
 if __name__ == "__main__":
     uvicorn.run(app, host="0.0.0.0", port=8000)
+# fovra-ci-revision: 2026-12-02T12:06:01Z
